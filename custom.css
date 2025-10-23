@@ -1,0 +1,34 @@
+/* ===========================================================
+   Nama      : Muhammad Apdika Rizki Dwi
+   NIM       : 2412500726
+   Semester  : 3
+   File      : custom.css
+   Deskripsi : File CSS tambahan untuk mempercantik tampilan CV
+   =========================================================== */
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+/* Tampilan area banner atau hero section */
+.hero {
+  background: linear-gradient(180deg, rgba(13,110,253,0.08), rgba(13,110,253,0.02));
+}
+
+/* Gaya foto profil */
+.profile-pic {
+  max-width: 180px;
+  border: 6px solid #fff;
+  box-shadow: 0 8px 20px rgba(13,110,253,0.12);
+}
+
+/* Warna judul section */
+.section-title {
+  color: #0d6efd;
+}
+
+/* Warna dan gaya footer */
+.footer {
+  background: #0d6efd;
+  color: #fff;
+}
